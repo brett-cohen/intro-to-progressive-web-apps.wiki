@@ -9,4 +9,4 @@ I'm Brett:
 * BS in CS, Worcester Polytechnic Institute '18
 * Developer at KREL since January 2019
 * My website: [brettcohendev.com](brettcohendev.com)
-* My GitHub (You are here): [Chloroplast] (https://github.com/Chloroplast)
+* My GitHub (You are here): [Chloroplast](https://github.com/Chloroplast)
